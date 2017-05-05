@@ -1,3 +1,3 @@
-Welcome to the ostmodern wiki!
+# # # Welcome to the ostmodern wiki!
 
-> It's really great honest
+* * * > It's really great honest
